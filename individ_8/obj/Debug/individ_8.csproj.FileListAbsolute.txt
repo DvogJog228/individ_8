@@ -1,0 +1,10 @@
+C:\Grachev_C#\individ_8\bin\Debug\individ_8.exe.config
+C:\Grachev_C#\individ_8\bin\Debug\individ_8.exe
+C:\Grachev_C#\individ_8\bin\Debug\individ_8.pdb
+C:\Grachev_C#\individ_8\obj\Debug\individ_8.csproj.AssemblyReference.cache
+C:\Grachev_C#\individ_8\obj\Debug\individ_8.Form1.resources
+C:\Grachev_C#\individ_8\obj\Debug\individ_8.Properties.Resources.resources
+C:\Grachev_C#\individ_8\obj\Debug\individ_8.csproj.GenerateResource.cache
+C:\Grachev_C#\individ_8\obj\Debug\individ_8.csproj.CoreCompileInputs.cache
+C:\Grachev_C#\individ_8\obj\Debug\individ_8.exe
+C:\Grachev_C#\individ_8\obj\Debug\individ_8.pdb
